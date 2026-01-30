@@ -24,3 +24,35 @@ Vision Gate is a high-performance, hyper-modern facial recognition attendance in
 1. Clone the repository:
    ```bash
    git clone [https://github.com/your-username/attendance-system.git](https://github.com/your-username/attendance-system.git)
+
+
+   Install dependencies:
+
+Bash
+npm install
+Run the development server:
+
+Bash
+npm run dev
+📂 Directory Structure
+/app: Contains the 4 core pages (Home, Section Select, Camera, Report).
+
+/app/globals.css: Custom scanning animations and mesh gradient backgrounds.
+
+/public: Static assets and icons.
+
+📝 Future Roadmap
+[ ] Integration with MongoDB for persistent storage.
+
+[ ] Implementation of face-api.js for actual biometric verification.
+
+[ ] Exportable CSV attendance reports for teachers.
+
+
+---
+
+### Helpful Tips for your FYP Defense:
+* **The "Mock" Button:** If the examiner asks why it's not "auto-detecting," explain that the **Front-end UI logic** is ready, and the next phase is connecting the Python/TensorFlow or `face-api.js` model.
+* **Vercel Analytics:** Show the examiner the Vercel dashboard; it makes your project look professional and "production-ready."
+
+**What would you like to do next?** I can help you set up the **MongoDB Schema** to star
